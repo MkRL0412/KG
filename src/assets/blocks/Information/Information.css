@@ -1,0 +1,53 @@
+.information{
+    padding: 80px 0;
+}
+
+.information__box{
+    display: flex;
+    column-gap: 23px;
+}
+
+.information__text__box{
+    width: 50%;
+}
+
+.information__title{
+    font-size: 40px; 
+    font-family: "Prosto One", sans-serif;
+    color: #2F4033;
+}
+
+.information__text{
+    margin-top: 24px;
+    color: #315F3D;
+}
+
+.information__number{
+    margin-top:24px ;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.number_title {
+    font-size: 40px;
+    font-family: "Prosto One", sans-serif;
+    color: #315F3D;
+}
+
+.information__iamge__box{
+    width: 50%;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.information__iamge__box img:last-child{
+    width: 260px;
+    bottom: 0;
+    left: 0;
+    transform: translate(35%, 25%);
+    position: absolute;
+}
+

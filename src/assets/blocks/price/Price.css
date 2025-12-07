@@ -1,0 +1,230 @@
+
+.price{
+    padding: 80px 0;
+    background-color: #F3F5F1;
+}
+
+.price__title{
+    font-family: "Prosto One", sans-serif;
+    color: #2F4033;
+    font-size: 36px;
+}
+.price__subtitle{
+    font-size: 24px;
+    color: #315F3D;
+}
+
+.price__box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.price__block{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 53px;
+    column-gap: 12px;
+}
+
+.price__card, .price__card__recommended{
+    width: 45%;
+    padding: 32px 24px;
+    border-radius: 19px;
+}
+
+.price__card{
+    background-color: #fff;
+    box-shadow: 0px 2px 28.5px 2px #00000012;
+    transition: 0.5s;
+
+}
+
+.price__card:hover{
+    transform: scale(110%);
+    transition: 0.5s;
+    box-shadow: 0px 5px 38.5px 5px #00000012;
+}
+
+.price__card__title{
+    font-size: 24px;
+    color: #315F3D;
+}
+
+.price__card__price{
+    font-family: "Prosto One", sans-serif;
+    margin-top: 12px;
+    font-size: 30px;
+    color: #2F4033;
+}
+
+.price__card__price span{
+    font-size: 20px;
+}
+
+.price__card__desc{
+    font-size: 16px;
+    color: #315F3D;
+}
+
+.price__plus__list{
+    margin: 32px 0;
+}
+
+.price__plus__item{
+    display: flex;
+    justify-content: flex-start;
+    font-size: 16px;
+    color: #315F3D;
+    margin: 8px;
+}
+
+.price__button{
+    height: 78px;
+    width: 100%;
+    background-color: #3A7851;
+    border-radius: 13px;
+    color: #fff;
+}
+
+.price__button:hover{
+    animation: pIn1 0.5s ease forwards;
+}
+
+
+.price__card__recommended .price__button{
+    background-color: #FFFFFF;
+    color: #2F4033
+}
+
+.price__card__recommended .price__button:hover{
+    animation: pIn2 0.5s ease forwards;
+}
+
+.price__card__recommended{
+    background-color: #3A7851;
+    box-shadow: 0px 2px 28.5px 2px #00000012;
+    transition: 0.5s;
+}
+.price__card__recommended:hover{
+    transform: scale(110%);
+    transition: 0.5s;
+    box-shadow: 0px 5px 38.5px 5px #00000012;
+}
+
+.price__card__recommended .price__card__title, 
+.price__card__recommended .price__card__price, 
+.price__card__recommended .price__card__price span, 
+.price__card__recommended .price__card__desc,
+.price__card__recommended .price__plus__item{
+    color: rgb(255, 255, 255);
+}
+
+@keyframes pIn1
+{
+	0% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118), rgb(58, 120, 81) 1%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118), rgb(58, 120, 81) 1%);
+        background: linear-gradient(45deg, rgb(0, 195, 118), rgb(58, 120, 81) 1%);
+    }
+    12%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 1%, rgb(58, 120, 81) 15%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 1%, rgb(58, 120, 81) 15%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 1%, rgb(58, 120, 81) 15%); 
+    }
+	25% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 2%, rgb(58, 120, 81) 30%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 2%, rgb(58, 120, 81) 30%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 2%, rgb(58, 120, 81) 30%);
+    }
+
+    37%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 21%, rgb(58, 120, 81) 45%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 21%, rgb(58, 120, 81) 45%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 21%, rgb(58, 120, 81) 45%);
+    }
+    50% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 31%, rgb(58, 120, 81) 60%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 31%, rgb(58, 120, 81) 60%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 31%, rgb(58, 120, 81) 60%);
+    }
+
+    62%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 41%, rgb(58, 120, 81) 75%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 41%, rgb(58, 120, 81) 75%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 41%, rgb(58, 120, 81) 75%);
+    }
+
+    75% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 62%, rgb(58, 120, 81) 90%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 62%, rgb(58, 120, 81) 90%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 62%, rgb(58, 120, 81) 90%);
+    }
+    
+    87%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 71%, rgb(58, 120, 81) 90%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 71%, rgb(58, 120, 81) 90%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 71%, rgb(58, 120, 81) 90%);
+    }
+
+    100% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 100%, rgb(58, 120, 81) 100%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 100%, rgb(58, 120, 81) 100%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 100%, rgb(58, 120, 81) 100%);
+    }
+}
+
+@keyframes pIn2
+{
+	0% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118), rgb(255, 255, 255) 1%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118), rgb(255, 255, 255) 1%);
+        background: linear-gradient(45deg, rgb(0, 195, 118), rgb(255, 255, 255) 1%);
+    }
+    12%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 1%, rgb(255, 255, 255) 15%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 1%, rgb(255, 255, 255) 15%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 1%, rgb(255, 255, 255) 15%); 
+    }
+	25% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 2%, rgb(255, 255, 255) 30%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 2%, rgb(255, 255, 255) 30%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 2%, rgb(255, 255, 255) 30%);
+    }
+
+    37%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 21%, rgb(255, 255, 255) 45%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 21%, rgb(255, 255, 255) 45%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 21%, rgb(255, 255, 255) 45%);
+    }
+    50% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 31%, rgb(255, 255, 255) 60%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 31%, rgb(255, 255, 255) 60%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 31%, rgb(255, 255, 255) 60%);
+    }
+
+    62%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 41%, rgb(255, 255, 255) 75%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 41%, rgb(255, 255, 255) 75%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 41%, rgb(255, 255, 255) 75%);
+    }
+
+    75% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 62%, rgb(255, 255, 255) 90%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 62%, rgb(255, 255, 255) 90%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 62%, rgb(255, 255, 255) 90%);
+    }
+    
+    87%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 71%, rgb(255, 255, 255) 90%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 71%, rgb(255, 255, 255) 90%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 71%, rgb(255, 255, 255) 90%);
+    }
+
+    100% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 100%, rgb(255, 255, 255) 100%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 100%, rgb(255, 255, 255) 100%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 100%, rgb(255, 255, 255) 100%);
+    }
+}

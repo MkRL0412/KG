@@ -1,0 +1,53 @@
+.header__menu__user{
+    position: absolute;
+    width: 193px;
+    height: 400px;
+    padding: 16px;
+    border-radius: 12px;
+    top: -15px;
+    background-color: #fff;
+    left: -129px;
+    z-index: 10;
+}
+
+.top__header{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.login__avatar{
+    align-items: center;
+}
+
+.header__user__nickname{
+    font-size: 14px;
+    font-family: "Prosto One", sans-serif;
+    text-align: center;
+}
+
+.header__user__email{
+    font-size: 13px;
+    color: #315F3D;
+    margin-top: 5px;
+}
+
+.header__user__box{
+    
+    margin-top: 15px;
+}
+
+.header__user__item{
+    padding: 12px;
+    display: flex;
+    column-gap: 12px;
+    transition: 0.7s;
+    border-radius: 4px;
+}
+
+
+
+.header__user__item:hover{
+    background-color: #CDDACE;
+    transition: 0.7s;
+}

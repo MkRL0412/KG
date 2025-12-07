@@ -1,0 +1,130 @@
+.header{
+    z-index: 999;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.header__box{
+    height: 79px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu__header__list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 9px;
+    font-size: 14px;
+    color: #fff;
+}
+
+.menu__header__item::after{
+    content: '';
+    display: block;
+    width: 0%;
+    height: 3px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 2px;
+    transition: .7s;
+}
+
+.menu__header__item:hover::after{
+    width: 100%;
+    transition: .7s;
+}
+
+.login__button{
+    font-family: "Prosto One", sans-serif;
+    color: #fff;
+    padding: 14px 31px;
+    border-radius: 47px;
+    background-color: #3A7851;
+}
+
+.login__button:hover 
+{
+	animation: pIn 0.5s ease forwards;
+}
+
+@keyframes pIn
+{
+	0% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118), rgb(58, 120, 81) 1%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118), rgb(58, 120, 81) 1%);
+        background: linear-gradient(45deg, rgb(0, 195, 118), rgb(58, 120, 81) 1%);
+    }
+    12%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 1%, rgb(58, 120, 81) 15%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 1%, rgb(58, 120, 81) 15%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 1%, rgb(58, 120, 81) 15%); 
+    }
+	25% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 2%, rgb(58, 120, 81) 30%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 2%, rgb(58, 120, 81) 30%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 2%, rgb(58, 120, 81) 30%);
+    }
+
+    37%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 21%, rgb(58, 120, 81) 45%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 21%, rgb(58, 120, 81) 45%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 21%, rgb(58, 120, 81) 45%);
+    }
+    50% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 31%, rgb(58, 120, 81) 60%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 31%, rgb(58, 120, 81) 60%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 31%, rgb(58, 120, 81) 60%);
+    }
+
+    62%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 41%, rgb(58, 120, 81) 75%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 41%, rgb(58, 120, 81) 75%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 41%, rgb(58, 120, 81) 75%);
+    }
+
+    75% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 62%, rgb(58, 120, 81) 90%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 62%, rgb(58, 120, 81) 90%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 62%, rgb(58, 120, 81) 90%);
+    }
+    
+    87%{
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 71%, rgb(58, 120, 81) 90%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 71%, rgb(58, 120, 81) 90%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 71%, rgb(58, 120, 81) 90%);
+    }
+
+    100% {
+        background: -webkit-linear-gradient(45deg, rgb(0, 195, 118) 100%, rgb(58, 120, 81) 100%);
+        background: -moz-linear-gradient(45deg, rgb(0, 195, 118) 100%, rgb(58, 120, 81) 100%);
+        background: linear-gradient(45deg, rgb(0, 195, 118) 100%, rgb(58, 120, 81) 100%);
+    }
+}
+
+.login__header__box{
+    position: relative;
+    z-index: 10;
+}
+
+.login__avatar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Prosto One", sans-serif;
+    width: 48px;
+    height: 48px;
+    background-color: #9CB09D;
+    color: #2F4033;
+    border-radius: 50%;
+    font-size: 20px;
+    letter-spacing: -3px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+

@@ -1,0 +1,134 @@
+.action{
+    padding: 80px;
+    background-color: #F3F5F1;
+}
+
+.action__title{
+    text-align: center;
+    font-family: "Prosto One", sans-serif;
+    font-size: 36px;
+    color: #2F4033;
+}
+
+.action__box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 10px;
+    margin-top: 20px;
+   
+}
+
+.action__card{
+    border-radius: 12px;
+    max-width: 50%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 48px;
+    overflow: hidden;
+    min-height: 400px;
+}
+
+.action__card__bg{
+    border-radius: 12px;
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    min-height: 100%;
+}
+
+.action__card__content{
+    position: relative;
+    z-index: 1;
+    
+}
+
+.action__card__title{
+    text-align: center;
+    font-family: "Prosto One", sans-serif;
+    color: #FFFFFF;
+    font-size: 32px;
+    margin-bottom: 24px;
+    z-index: 1;
+}
+.action__card_desc{
+    font-size: 20px;
+    color: #FFFFFF;
+    z-index: 1;
+}
+
+
+
+.action__button{
+    margin-top: auto;
+    margin-top: 34px;
+    padding: 12px 55px;
+    background: #fff;
+    border-radius: 46px;
+    z-index: 1;
+}
+.action__button:hover{
+    background: #fff;
+    color: #fff;
+    animation: pIn1 0.5s ease forwards;
+    transition: 0.5s;
+}
+@keyframes pIn2
+{
+	0% {
+        background: -webkit-linear-gradient(45deg, rgb(255, 255, 251), rgb(0, 195, 118) 1%);
+        background: -moz-linear-gradient(45deg, rgb(255, 255, 251), rgb(0, 195, 118) 1%);
+        background: linear-gradient(45deg, rgb(255, 255, 251), rgb(0, 195, 118) 1%);
+    }
+    12%{
+        background: -webkit-linear-gradient(45deg, rgb(255, 255, 251) 1%, rgb(0, 195, 118) 15%);
+        background: -moz-linear-gradient(45deg, rgb(255, 255, 251) 1%, rgb(0, 195, 118) 15%);
+        background: linear-gradient(45deg, rgb(255, 255, 251) 1%, rgb(0, 195, 118) 15%); 
+    }
+	25% {
+        background: -webkit-linear-gradient(45deg, rgb(255, 255, 251) 2%, rgb(0, 195, 118) 30%);
+        background: -moz-linear-gradient(45deg, rgb(255, 255, 251) 2%, rgb(0, 195, 118) 30%);
+        background: linear-gradient(45deg, rgb(255, 255, 251) 2%, rgb(0, 195, 118) 30%);
+    }
+
+    37%{
+        background: -webkit-linear-gradient(45deg, rgb(255, 255, 251) 21%, rgb(0, 195, 118) 45%);
+        background: linear-gradient(45deg, rgb(255, 255, 251) 21%, rgb(0, 195, 118) 45%);
+        background: -moz-linear-gradient(45deg, rgb(255, 255, 251) 21%, rgb(0, 195, 118) 45%);
+    }
+    50% {
+        background: -webkit-linear-gradient(45deg, rgb(255, 255, 251) 31%, rgb(0, 195, 118) 60%);
+        background: -moz-linear-gradient(45deg, rgb(255, 255, 251) 31%, rgb(0, 195, 118) 60%);
+        background: linear-gradient(45deg, rgb(255, 255, 251) 31%, rgb(0, 195, 118) 60%);
+    }
+
+    62%{
+        background: -webkit-linear-gradient(45deg, rgb(255, 255, 251) 41%, rgb(0, 195, 118) 75%);
+        background: -moz-linear-gradient(45deg, rgb(255, 255, 251) 41%, rgb(0, 195, 118) 75%);
+        background: linear-gradient(45deg, rgb(255, 255, 251) 41%, rgb(0, 195, 118) 75%);
+    }
+
+    75% {
+        background: -webkit-linear-gradient(45deg, rgb(255, 255, 251) 62%, rgb(0, 195, 118) 90%);
+        background: -moz-linear-gradient(45deg, rgb(255, 255, 251) 62%, rgb(0, 195, 118) 90%);
+        background: linear-gradient(45deg, rgb(255, 255, 251) 62%, rgb(0, 195, 118) 90%);
+    }
+    
+    87%{
+        background: -webkit-linear-gradient(45deg, rgb(255, 255, 251) 71%, rgb(0, 195, 118) 90%);
+        background: -moz-linear-gradient(45deg, rgb(255, 255, 251) 71%, rgb(0, 195, 118) 90%);
+        background: linear-gradient(45deg, rgb(255, 255, 251) 71%, rgb(0, 195, 118) 90%);
+    }
+
+    100% {
+        background: -webkit-linear-gradient(45deg, rgb(255, 255, 251) 100%, rgb(0, 195, 118) 100%);
+        background: -moz-linear-gradient(45deg, rgb(255, 255, 251) 100%, rgb(0, 195, 118) 100%);
+        background: linear-gradient(45deg, rgb(255, 255, 251) 100%, rgb(0, 195, 118) 100%);
+    }
+}

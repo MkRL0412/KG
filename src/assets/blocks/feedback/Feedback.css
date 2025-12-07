@@ -1,0 +1,106 @@
+.feedback{
+    padding: 80px;
+    background: #FBFAF9;
+}
+
+.feedback__box{
+    display: flex;
+    justify-content: space-between;
+    column-gap: 32px;
+}
+
+.feedback__title{
+    color: #4A7754;
+    font-size: 36px;
+    font-family: "Prosto One", sans-serif;
+}
+
+.feedback__text{
+    color: #315F3D;
+    font-size: 20px;
+}
+
+.feedback__form__box{
+    border-radius: 13px;
+    margin-top: 28px;
+    padding: 48px;
+    box-shadow: 0px 2px 28.5px 2px #00000012;
+}
+
+.feedback__input{
+    padding: 16px 25px;
+    margin-top:28px;
+    width: 100%;
+    height: 69px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8D0CC;
+    border-radius: 9px;
+}
+
+.feedback__form__btn{
+    margin:28px 0;
+    width: 100%;
+    height: 69px;
+    background: #E87C35;
+    border-radius: 9px;
+    color: #fff;
+}
+
+.confidicial{
+    text-align: center;
+    color: #315F3D;
+}
+
+.confidicial a{
+    color: #315F3D;
+}
+
+.feedback__form{
+    width: 50%;
+}
+
+.feedback__contact{
+    width: 50%;
+}
+
+.feedback__contact button{
+    width: 100%;
+}
+
+
+.feedback__content__btn{
+    display: flex;
+    column-gap: 18px;
+    min-width: 100%;
+    padding: 15px 24px;
+    background: #FFFFFF;
+    box-shadow: 0px 2px 28.5px 2px #00000012;
+    margin: 16px 0;
+    border-radius: 19px;
+
+}
+
+.feedback__icon{
+    width: 60px;
+    height: 60px;
+    background-color: #DAD4CDB8;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.feedback__box__text{
+    text-align: start;
+}
+
+.feedbck___title__btn{
+    font-size: 20px;
+    color: #315F3D;
+    margin-bottom: 5px;
+}
+
+.feedback__contact__btn{
+    font-family: "Prosto One", sans-serif;
+    color: #2F4033;
+    font-size: 20px;
+}

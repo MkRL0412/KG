@@ -1,0 +1,47 @@
+.preview{
+    height: 100vh;
+    background-image: url(./image/bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.preview__box{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 690px;
+    margin: 0 auto;
+    color: #fff;
+}
+
+.title__preview{
+    font-family: "Prosto One", sans-serif;
+    font-size: 64px;
+
+}
+.subtitle__preview{
+    font-family: "Prosto One", sans-serif;
+    font-size: 24px;
+    
+}
+
+.preview__button__box{
+    display: flex;
+    column-gap: 6px;
+    margin-top: 50px;
+}
+
+.preview__button{
+    padding: 28px 45px;
+    font-size: 20px;
+    border-radius: 47px;
+    background-color: #3A7851;
+    transition: 0.7s;
+}
+.preview__button:hover{
+    background-color: #B6B6B63D;
+    transition: 0.7s;
+}

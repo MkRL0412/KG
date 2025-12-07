@@ -1,0 +1,118 @@
+.review{
+    padding: 80px 0;
+}
+
+.review__title{
+    font-size: 36px;
+    font-family: "Prosto One", sans-serif;
+    text-align: center;
+    margin-bottom: 59px;
+}
+
+.main_stat{
+    position: relative;
+    z-index: 1;
+    width: 24px;
+}
+
+.main_stat svg{
+    position: relative;
+    z-index: 1;
+    width: 24px;
+}
+
+.patern_stat{
+    position: absolute;
+    z-index: 1;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    
+    overflow: hidden;
+}
+
+.patern_stat svg{
+    min-width: 24px;
+}
+
+
+.review__slider__block{
+    display: flex;
+    justify-content: space-between;
+    column-gap: 50px;
+}
+
+.arrow__prew, .arrow__next{
+    border: 2px solid #2F4033;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.arrow__next{
+    transform: rotate(180deg);
+}
+
+.review__slider__block{
+    height: 330px;
+}
+
+.slider__window{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 19px;
+}
+
+.review__grade{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 25px;
+    height: 100%;
+    
+    transition: translate;
+    transition-property: transdorm;
+    transition-duration: 0.8s;
+    transition-timing-function: ease-in-out;
+    transition: 0.8s;
+}
+
+.review_slide{
+    padding: 24px 21px;
+    background-color: #EFF3ED;
+    box-shadow: 0px 2px 2.8px 1px #00000021;
+    border-radius: 19px;
+    font-size: 20px;
+    color: #315F3D;
+    min-width: 348px;
+    height: 320px;
+}
+
+.user__box{
+    margin-top: 32px;
+    display: flex;
+    align-items: flex-end;
+    column-gap: 12px;
+}
+
+.review__avatar{
+    height: 64px;
+    width: 64px;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #CDDACE;
+    color: #2F4033;
+    font-size: 32px;
+}
+
+.review__button__box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
